@@ -20,9 +20,9 @@
         "awesome-list",
         "free"
       ],
-      "likes": 569139,
-      "views": 569139,
-      "forks": 53111,
+      "likes": 569150,
+      "views": 569150,
+      "forks": 53113,
       "language": "Markdown",
       "languageColor": "#8b949e",
       "repoUrl": "https://github.com/codecrafters-io/build-your-own-x",
@@ -47,8 +47,8 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 552492,
-      "views": 552492,
+      "likes": 552531,
+      "views": 552531,
       "forks": 39065,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -74,9 +74,9 @@
         "api",
         "apis"
       ],
-      "likes": 504752,
-      "views": 504752,
-      "forks": 57297,
+      "likes": 504771,
+      "views": 504771,
+      "forks": 57300,
       "language": "Python",
       "languageColor": "#3572A5",
       "repoUrl": "https://github.com/public-apis/public-apis",
@@ -85,7 +85,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 3,
-      "openIssues": 3558
+      "openIssues": 3566
     },
     {
       "id": "github-1209966933",
@@ -101,9 +101,9 @@
         "agent-skills",
         "ai"
       ],
-      "likes": 498953,
-      "views": 498953,
-      "forks": 119838,
+      "likes": 499049,
+      "views": 499049,
+      "forks": 119845,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/morluto/rea",
@@ -112,7 +112,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 4,
-      "openIssues": 1110
+      "openIssues": 1112
     },
     {
       "id": "github-28457823",
@@ -128,9 +128,9 @@
         "careers",
         "certification"
       ],
-      "likes": 460245,
-      "views": 460245,
-      "forks": 47288,
+      "likes": 460246,
+      "views": 460246,
+      "forks": 47323,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
@@ -139,7 +139,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 5,
-      "openIssues": 141
+      "openIssues": 142
     },
     {
       "id": "github-13491895",
@@ -155,8 +155,8 @@
         "books",
         "education"
       ],
-      "likes": 403763,
-      "views": 403763,
+      "likes": 403769,
+      "views": 403769,
       "forks": 67356,
       "language": "Python",
       "languageColor": "#3572A5",
@@ -166,7 +166,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 6,
-      "openIssues": 142
+      "openIssues": 143
     },
     {
       "id": "github-1103012935",
@@ -182,9 +182,9 @@
         "ai",
         "assistant"
       ],
-      "likes": 396142,
-      "views": 396142,
-      "forks": 83968,
+      "likes": 396145,
+      "views": 396145,
+      "forks": 84144,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/openclaw/openclaw",
@@ -193,7 +193,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 7,
-      "openIssues": 10615
+      "openIssues": 10604
     },
     {
       "id": "github-83222441",
@@ -209,9 +209,9 @@
         "design",
         "design-patterns"
       ],
-      "likes": 380370,
-      "views": 380370,
-      "forks": 59533,
+      "likes": 380382,
+      "views": 380382,
+      "forks": 59535,
       "language": "Python",
       "languageColor": "#3572A5",
       "repoUrl": "https://github.com/donnemartin/system-design-primer",
@@ -236,8 +236,8 @@
         "angular-roadmap",
         "backend-roadmap"
       ],
-      "likes": 373811,
-      "views": 373811,
+      "likes": 373813,
+      "views": 373813,
       "forks": 45507,
       "language": "TypeScript",
       "languageColor": "#2b7489",
@@ -247,7 +247,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 9,
-      "openIssues": 1
+      "openIssues": 0
     },
     {
       "id": "github-60493101",
@@ -263,8 +263,8 @@
         "algorithm",
         "algorithms"
       ],
-      "likes": 365736,
-      "views": 365736,
+      "likes": 365740,
+      "views": 365740,
       "forks": 85223,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -288,9 +288,9 @@
       "tags": [
         "Shell"
       ],
-      "likes": 346764,
-      "views": 346764,
-      "forks": 29454,
+      "likes": 346826,
+      "views": 346826,
+      "forks": 29459,
       "language": "Shell",
       "languageColor": "#89e051",
       "repoUrl": "https://github.com/mattpocock/skills",
@@ -315,9 +315,9 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 346099,
-      "views": 346099,
-      "forks": 16140,
+      "likes": 346124,
+      "views": 346124,
+      "forks": 16144,
       "language": "Unknown",
       "languageColor": "#8b949e",
       "repoUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
@@ -342,8 +342,8 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 340024,
-      "views": 340024,
+      "likes": 340035,
+      "views": 340035,
       "forks": 29228,
       "language": "Python",
       "languageColor": "#3572A5",
@@ -369,9 +369,9 @@
         "ai",
         "brainstorming"
       ],
-      "likes": 337578,
-      "views": 337578,
-      "forks": 30146,
+      "likes": 337617,
+      "views": 337617,
+      "forks": 30148,
       "language": "Shell",
       "languageColor": "#89e051",
       "repoUrl": "https://github.com/obra/superpowers",
@@ -396,9 +396,9 @@
         "ai-agents",
         "anthropic"
       ],
-      "likes": 322658,
-      "views": 322658,
-      "forks": 47216,
+      "likes": 322695,
+      "views": 322695,
+      "forks": 47218,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "repoUrl": "https://github.com/affaan-m/ECC",
@@ -407,7 +407,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 15,
-      "openIssues": 311
+      "openIssues": 321
     },
     {
       "id": "github-1333065091",
@@ -423,9 +423,9 @@
         "ai-agents",
         "cordis"
       ],
-      "likes": 294767,
-      "views": 294767,
-      "forks": 37073,
+      "likes": 294825,
+      "views": 294825,
+      "forks": 37079,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/deepseek-ai/deepseek-harness",
@@ -450,8 +450,8 @@
         "beginner-project",
         "cpp"
       ],
-      "likes": 291512,
-      "views": 291512,
+      "likes": 291513,
+      "views": 291513,
       "forks": 36909,
       "language": "Python",
       "languageColor": "#3572A5",
@@ -475,8 +475,8 @@
       "tags": [
         "Unknown"
       ],
-      "likes": 277226,
-      "views": 277226,
+      "likes": 277227,
+      "views": 277227,
       "forks": 20577,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -502,9 +502,9 @@
         "ai",
         "ai-agent"
       ],
-      "likes": 271976,
-      "views": 271976,
-      "forks": 62521,
+      "likes": 272018,
+      "views": 272018,
+      "forks": 62545,
       "language": "Python",
       "languageColor": "#3572A5",
       "repoUrl": "https://github.com/NousResearch/hermes-agent",
@@ -513,7 +513,7 @@
       "updatedAt": "2026-12-14",
       "collectedAt": "2026-12-14",
       "rank": 19,
-      "openIssues": 56030
+      "openIssues": 56054
     },
     {
       "id": "github-138393139",
@@ -529,9 +529,9 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 265905,
-      "views": 265905,
-      "forks": 15104,
+      "likes": 265925,
+      "views": 265925,
+      "forks": 15105,
       "language": "Unknown",
       "languageColor": "#8b949e",
       "repoUrl": "https://github.com/trimstray/the-book-of-secret-knowledge",
