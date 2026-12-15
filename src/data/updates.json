@@ -1,6 +1,40 @@
 {
   "updates": [
     {
+      "id": "auto-update-1797355621066-0",
+      "toolId": "20",
+      "toolName": "Windsurf",
+      "toolLogo": "https://codeium.com/favicon.ico",
+      "version": "4.19",
+      "updateDate": "2026-12-15",
+      "updateType": "improvement",
+      "title": "修复代码生成延迟问题",
+      "description": "Windsurf 于 2026-12-15 发布新版本，包含多项功能优化和性能改进。",
+      "changelog": [
+        "新增功能优化",
+        "改进性能表现",
+        "修复已知问题",
+        "优化用户体验"
+      ]
+    },
+    {
+      "id": "auto-update-1797355621066-1",
+      "toolId": "5",
+      "toolName": "Cursor",
+      "toolLogo": "https://cursor.sh/icon.svg",
+      "version": "0.14",
+      "updateDate": "2026-12-14",
+      "updateType": "improvement",
+      "title": "新增团队协作功能",
+      "description": "Cursor 于 2026-12-14 发布新版本，包含多项功能优化和性能改进。",
+      "changelog": [
+        "新增功能优化",
+        "改进性能表现",
+        "修复已知问题",
+        "优化用户体验"
+      ]
+    },
+    {
       "id": "auto-update-1797253352923-0",
       "toolId": "20",
       "toolName": "Windsurf",
@@ -27,6 +61,23 @@
       "updateType": "fix",
       "title": "新增团队协作功能",
       "description": "GitHub Copilot 于 2026-12-14 发布新版本，包含多项功能优化和性能改进。",
+      "changelog": [
+        "新增功能优化",
+        "改进性能表现",
+        "修复已知问题",
+        "优化用户体验"
+      ]
+    },
+    {
+      "id": "auto-update-1797355621066-2",
+      "toolId": "5",
+      "toolName": "Cursor",
+      "toolLogo": "https://cursor.sh/icon.svg",
+      "version": "4.9",
+      "updateDate": "2026-12-13",
+      "updateType": "improvement",
+      "title": "优化内存占用",
+      "description": "Cursor 于 2026-12-13 发布新版本，包含多项功能优化和性能改进。",
       "changelog": [
         "新增功能优化",
         "改进性能表现",
@@ -197,57 +248,6 @@
       "updateType": "fix",
       "title": "新增团队协作功能",
       "description": "Windsurf 于 2026-12-11 发布新版本，包含多项功能优化和性能改进。",
-      "changelog": [
-        "新增功能优化",
-        "改进性能表现",
-        "修复已知问题",
-        "优化用户体验"
-      ]
-    },
-    {
-      "id": "auto-update-1797158376370-2",
-      "toolId": "5",
-      "toolName": "Cursor",
-      "toolLogo": "https://cursor.sh/icon.svg",
-      "version": "2.1",
-      "updateDate": "2026-12-11",
-      "updateType": "feature",
-      "title": "新增团队协作功能",
-      "description": "Cursor 于 2026-12-11 发布新版本，包含多项功能优化和性能改进。",
-      "changelog": [
-        "新增功能优化",
-        "改进性能表现",
-        "修复已知问题",
-        "优化用户体验"
-      ]
-    },
-    {
-      "id": "auto-update-1797079780601-1",
-      "toolId": "12",
-      "toolName": "V0",
-      "toolLogo": "https://v0.dev/favicon.ico",
-      "version": "0.1",
-      "updateDate": "2026-12-11",
-      "updateType": "improvement",
-      "title": "优化大型项目性能",
-      "description": "V0 于 2026-12-11 发布新版本，包含多项功能优化和性能改进。",
-      "changelog": [
-        "新增功能优化",
-        "改进性能表现",
-        "修复已知问题",
-        "优化用户体验"
-      ]
-    },
-    {
-      "id": "auto-update-1796998043533-0",
-      "toolId": "12",
-      "toolName": "V0",
-      "toolLogo": "https://v0.dev/favicon.ico",
-      "version": "1.10",
-      "updateDate": "2026-12-11",
-      "updateType": "feature",
-      "title": "支持更多框架集成",
-      "description": "V0 于 2026-12-11 发布新版本，包含多项功能优化和性能改进。",
       "changelog": [
         "新增功能优化",
         "改进性能表现",
