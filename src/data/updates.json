@@ -1,6 +1,40 @@
 {
   "updates": [
     {
+      "id": "auto-update-1798690230843-0",
+      "toolId": "4",
+      "toolName": "GitHub Copilot",
+      "toolLogo": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+      "version": "0.17",
+      "updateDate": "2026-12-31",
+      "updateType": "feature",
+      "title": "新增团队协作功能",
+      "description": "GitHub Copilot 于 2026-12-31 发布新版本，包含多项功能优化和性能改进。",
+      "changelog": [
+        "新增功能优化",
+        "改进性能表现",
+        "修复已知问题",
+        "优化用户体验"
+      ]
+    },
+    {
+      "id": "auto-update-1798690230843-1",
+      "toolId": "4",
+      "toolName": "GitHub Copilot",
+      "toolLogo": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+      "version": "2.3",
+      "updateDate": "2026-12-30",
+      "updateType": "fix",
+      "title": "支持更多框架集成",
+      "description": "GitHub Copilot 于 2026-12-30 发布新版本，包含多项功能优化和性能改进。",
+      "changelog": [
+        "新增功能优化",
+        "改进性能表现",
+        "修复已知问题",
+        "优化用户体验"
+      ]
+    },
+    {
       "id": "auto-update-1798608599110-0",
       "toolId": "14",
       "toolName": "Bolt",
@@ -27,6 +61,23 @@
       "updateType": "fix",
       "title": "优化内存占用",
       "description": "V0 于 2026-12-30 发布新版本，包含多项功能优化和性能改进。",
+      "changelog": [
+        "新增功能优化",
+        "改进性能表现",
+        "修复已知问题",
+        "优化用户体验"
+      ]
+    },
+    {
+      "id": "auto-update-1798690230843-2",
+      "toolId": "5",
+      "toolName": "Cursor",
+      "toolLogo": "https://cursor.sh/icon.svg",
+      "version": "3.19",
+      "updateDate": "2026-12-29",
+      "updateType": "fix",
+      "title": "优化内存占用",
+      "description": "Cursor 于 2026-12-29 发布新版本，包含多项功能优化和性能改进。",
       "changelog": [
         "新增功能优化",
         "改进性能表现",
@@ -197,57 +248,6 @@
       "updateType": "improvement",
       "title": "支持新的编程语言",
       "description": "V0 于 2026-12-28 发布新版本，包含多项功能优化和性能改进。",
-      "changelog": [
-        "新增功能优化",
-        "改进性能表现",
-        "修复已知问题",
-        "优化用户体验"
-      ]
-    },
-    {
-      "id": "auto-update-1798525392640-2",
-      "toolId": "5",
-      "toolName": "Cursor",
-      "toolLogo": "https://cursor.sh/icon.svg",
-      "version": "2.3",
-      "updateDate": "2026-12-27",
-      "updateType": "improvement",
-      "title": "新增团队协作功能",
-      "description": "Cursor 于 2026-12-27 发布新版本，包含多项功能优化和性能改进。",
-      "changelog": [
-        "新增功能优化",
-        "改进性能表现",
-        "修复已知问题",
-        "优化用户体验"
-      ]
-    },
-    {
-      "id": "auto-update-1798521085896-2",
-      "toolId": "12",
-      "toolName": "V0",
-      "toolLogo": "https://v0.dev/favicon.ico",
-      "version": "2.6",
-      "updateDate": "2026-12-27",
-      "updateType": "improvement",
-      "title": "优化内存占用",
-      "description": "V0 于 2026-12-27 发布新版本，包含多项功能优化和性能改进。",
-      "changelog": [
-        "新增功能优化",
-        "改进性能表现",
-        "修复已知问题",
-        "优化用户体验"
-      ]
-    },
-    {
-      "id": "auto-update-1798435120394-1",
-      "toolId": "5",
-      "toolName": "Cursor",
-      "toolLogo": "https://cursor.sh/icon.svg",
-      "version": "0.18",
-      "updateDate": "2026-12-27",
-      "updateType": "fix",
-      "title": "优化大型项目性能",
-      "description": "Cursor 于 2026-12-27 发布新版本，包含多项功能优化和性能改进。",
       "changelog": [
         "新增功能优化",
         "改进性能表现",
