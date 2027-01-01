@@ -20,9 +20,9 @@
         "awesome-list",
         "free"
       ],
-      "likes": 572666,
-      "views": 572666,
-      "forks": 53349,
+      "likes": 572677,
+      "views": 572677,
+      "forks": 53352,
       "language": "Markdown",
       "languageColor": "#8b949e",
       "repoUrl": "https://github.com/codecrafters-io/build-your-own-x",
@@ -47,8 +47,8 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 562079,
-      "views": 562079,
+      "likes": 562101,
+      "views": 562101,
       "forks": 39466,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -74,9 +74,9 @@
         "agent-skills",
         "ai"
       ],
-      "likes": 518510,
-      "views": 518510,
-      "forks": 122423,
+      "likes": 518555,
+      "views": 518555,
+      "forks": 122431,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/morluto/rea",
@@ -101,9 +101,9 @@
         "api",
         "apis"
       ],
-      "likes": 507636,
-      "views": 507636,
-      "forks": 58143,
+      "likes": 507647,
+      "views": 507647,
+      "forks": 58145,
       "language": "Python",
       "languageColor": "#3572A5",
       "repoUrl": "https://github.com/public-apis/public-apis",
@@ -130,7 +130,7 @@
       ],
       "likes": 460770,
       "views": 460770,
-      "forks": 46917,
+      "forks": 46916,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/freeCodeCamp/freeCodeCamp",
@@ -155,8 +155,8 @@
         "books",
         "education"
       ],
-      "likes": 404653,
-      "views": 404653,
+      "likes": 404654,
+      "views": 404654,
       "forks": 67468,
       "language": "Python",
       "languageColor": "#3572A5",
@@ -182,9 +182,9 @@
         "ai",
         "assistant"
       ],
-      "likes": 397223,
-      "views": 397223,
-      "forks": 83351,
+      "likes": 397222,
+      "views": 397222,
+      "forks": 83350,
       "language": "TypeScript",
       "languageColor": "#2b7489",
       "repoUrl": "https://github.com/openclaw/openclaw",
@@ -193,7 +193,7 @@
       "updatedAt": "2027-01-01",
       "collectedAt": "2027-01-01",
       "rank": 7,
-      "openIssues": 10184
+      "openIssues": 10182
     },
     {
       "id": "github-83222441",
@@ -209,9 +209,9 @@
         "design",
         "design-patterns"
       ],
-      "likes": 382452,
-      "views": 382452,
-      "forks": 59708,
+      "likes": 382459,
+      "views": 382459,
+      "forks": 59709,
       "language": "Python",
       "languageColor": "#3572A5",
       "repoUrl": "https://github.com/donnemartin/system-design-primer",
@@ -236,8 +236,8 @@
         "angular-roadmap",
         "backend-roadmap"
       ],
-      "likes": 374870,
-      "views": 374870,
+      "likes": 374869,
+      "views": 374869,
       "forks": 45557,
       "language": "TypeScript",
       "languageColor": "#2b7489",
@@ -263,8 +263,8 @@
         "algorithm",
         "algorithms"
       ],
-      "likes": 366385,
-      "views": 366385,
+      "likes": 366387,
+      "views": 366387,
       "forks": 85215,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -288,9 +288,9 @@
       "tags": [
         "Shell"
       ],
-      "likes": 363727,
-      "views": 363727,
-      "forks": 30756,
+      "likes": 363787,
+      "views": 363787,
+      "forks": 30763,
       "language": "Shell",
       "languageColor": "#89e051",
       "repoUrl": "https://github.com/mattpocock/skills",
@@ -299,7 +299,7 @@
       "updatedAt": "2027-01-01",
       "collectedAt": "2027-01-01",
       "rank": 11,
-      "openIssues": 249
+      "openIssues": 250
     },
     {
       "id": "github-36633370",
@@ -315,8 +315,8 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 352014,
-      "views": 352014,
+      "likes": 352030,
+      "views": 352030,
       "forks": 16334,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -342,8 +342,8 @@
         "ai",
         "brainstorming"
       ],
-      "likes": 346613,
-      "views": 346613,
+      "likes": 346636,
+      "views": 346636,
       "forks": 30710,
       "language": "Shell",
       "languageColor": "#89e051",
@@ -369,8 +369,8 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 343933,
-      "views": 343933,
+      "likes": 343944,
+      "views": 343944,
       "forks": 29288,
       "language": "Python",
       "languageColor": "#3572A5",
@@ -396,9 +396,9 @@
         "ai-agents",
         "anthropic"
       ],
-      "likes": 332769,
-      "views": 332769,
-      "forks": 48404,
+      "likes": 332790,
+      "views": 332790,
+      "forks": 48409,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "repoUrl": "https://github.com/affaan-m/ECC",
@@ -407,7 +407,7 @@
       "updatedAt": "2027-01-01",
       "collectedAt": "2027-01-01",
       "rank": 15,
-      "openIssues": 341
+      "openIssues": 344
     },
     {
       "id": "github-1333065091",
@@ -423,8 +423,8 @@
         "ai-agents",
         "cordis"
       ],
-      "likes": 303446,
-      "views": 303446,
+      "likes": 303460,
+      "views": 303460,
       "forks": 38254,
       "language": "TypeScript",
       "languageColor": "#2b7489",
@@ -450,8 +450,8 @@
         "beginner-project",
         "cpp"
       ],
-      "likes": 292759,
-      "views": 292759,
+      "likes": 292756,
+      "views": 292756,
       "forks": 37001,
       "language": "Python",
       "languageColor": "#3572A5",
@@ -477,9 +477,9 @@
         "ai",
         "ai-agent"
       ],
-      "likes": 278608,
-      "views": 278608,
-      "forks": 64054,
+      "likes": 278616,
+      "views": 278616,
+      "forks": 64059,
       "language": "Python",
       "languageColor": "#3572A5",
       "repoUrl": "https://github.com/NousResearch/hermes-agent",
@@ -488,7 +488,7 @@
       "updatedAt": "2027-01-01",
       "collectedAt": "2027-01-01",
       "rank": 18,
-      "openIssues": 56458
+      "openIssues": 56305
     },
     {
       "id": "github-177736533",
@@ -502,8 +502,8 @@
       "tags": [
         "Unknown"
       ],
-      "likes": 277176,
-      "views": 277176,
+      "likes": 277175,
+      "views": 277175,
       "forks": 20539,
       "language": "Unknown",
       "languageColor": "#8b949e",
@@ -529,8 +529,8 @@
         "awesome",
         "awesome-list"
       ],
-      "likes": 270678,
-      "views": 270678,
+      "likes": 270694,
+      "views": 270694,
       "forks": 15258,
       "language": "Unknown",
       "languageColor": "#8b949e",
